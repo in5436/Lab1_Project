@@ -1,0 +1,12 @@
+Saving: evidence/lab3-flood/uart.log
+          evidence/lab3-flood/uart-actions.csv
+          evidence/lab3-flood/uart-summary.csv
+Detected firmware: cc42e0d816c4
+CONTROL: status 15/20, host RTT avg=15.93 ms
+FLOOD ONLY: status 15/100, missing=85, uart=(224, 30, 0, 0)
+LOADED FLOOD: status 0/100, missing=100, uart=(22, 2, 0, 0)
+WARNING: [STATS] final block not received
+Done. Send these three files for review:
+evidence/lab3-flood/uart.log
+evidence/lab3-flood/uart-actions.csv
+evidence/lab3-flood/uart-summary.csv

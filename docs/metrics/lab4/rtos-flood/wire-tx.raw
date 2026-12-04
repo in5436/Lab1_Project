@@ -1,0 +1,123 @@
+status=OK
+[FIRST_SAMPLE] sensor=LM35_ADC uptime_ms=31
+[SELF-TEST] LM35_ADC ch=IN0 raw=312 temp=25.1C status=OK
+[SELF-TEST] DOOR_SW pin=PA1 level=0 state=CLOSED status=OK
+System Init OK | Mode=ACTIVE | Commands: build, status, maint, active, clear, probe, sim_nack, perf, stats, stats reset, load 256, load 1024, load 4096, uart stats, uart reset, mem
+[TELEMETRY] ts=1004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=2004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=3004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=4004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=5004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[BUILD] git=lab4-metrics41 clock_hz=48000000 baud=115200
+[STATS] reset=OK
+[TELEMETRY] ts=6004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[UART_RX] reset=OK
+[STATUS] ts=6354 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6389 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6414 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6454 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6469 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6489 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6529 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6564 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6594 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6614 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6644 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6669 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6704 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6739 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6779 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6814 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6844 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6869 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6904 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=6939 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=7004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[UART_RX] bytes=151 lines=21 overrun_events=0 long_lines=0 ring_dropped=0 cmd_dropped=0
+[UART_TX] dropped=0
+[TELEMETRY] ts=8004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[UART_RX] reset=OK
+[STATUS] ts=8539 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=8541 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=8545 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=8549 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=8559 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=8734 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=9004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=10004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=11004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=12004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=13004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=14004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=15004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=16004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=16799 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=17004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=18004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=19004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=20004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=20809 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=21004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=22004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=23004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=24004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=24823 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=25004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=26004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=27004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=28004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=28823 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=29004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=30004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=31004 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=31838 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=32003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=33003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=34003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=34853 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=35003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=36003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=37003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=38003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=38368 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=38378 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=38381 ms mode=ACTIVE t[UART_RX] bytes=805 lines=110 overrun_events=0 long_lines=0 ring_dropped=0 cmd_dropped=26
+[UART_TX] dropped=69
+[STATUS] ts=38433 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[STATUS] ts=38583 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=39003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=40003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=41003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=42003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=43003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=44003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=45003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=46003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=47003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=48003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=48648 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=49003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=50003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=51003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=52003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=52653 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=53003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=54003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=55003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=56003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=56658 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=57003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=58003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=59003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=60003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=60673 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=61003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=62003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=63003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=64003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=65003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=66003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=67003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=68003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=69003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=70003 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg

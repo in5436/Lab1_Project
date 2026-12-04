@@ -1,0 +1,10 @@
+[wokwi]
+version = 1
+firmware = 'firmware/build/firmware.elf'
+elf = 'firmware/build/firmware.elf'
+rfc2217ServerPort = 48684
+vcdFile = 'rack-capture.vcd'
+
+[[chip]]
+name = 'rack-input'
+binary = 'rack-input.chip.wasm'

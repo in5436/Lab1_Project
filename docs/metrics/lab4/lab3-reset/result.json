@@ -1,0 +1,15 @@
+{
+  "elf_sha256": "73b92cab1e865aa3ad4bad66a99856d7e389753ce6c3489fc2b47ac66def6e33",
+  "cold": {
+    "boot_seen": false,
+    "first_ms": 4000,
+    "last_ms": 7000,
+    "observed": true
+  },
+  "restart": {
+    "boot_seen": false,
+    "first_ms": 1000,
+    "last_ms": 4000,
+    "observed": true
+  }
+}

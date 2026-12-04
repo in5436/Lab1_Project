@@ -1,0 +1,103 @@
+
+=== Server Rack Health Monitor: Self-Test (Bring-up) ===
+[BUILD] git=lab4-kernel clock_hz=48000000 baud=115200
+[FIRST_SAMPLE] sensor=MPU6050 uptime_ms=18
+[SELF-TEST] MPU6050 addr=0x68 who_am_i=0x68 ax=0 ay=0 az=1000 mg status=OK
+[FIRST_SAMPLE] sensor=LM35_ADC uptime_ms=31
+[SELF-TEST] LM35_ADC ch=IN0 raw=312 temp=25.1C status=OK
+[SELF-TEST] DOOR_SW pin=PA1 level=0 state=CLOSED status=OK
+System Init OK | Mode=ACTIVE | Commands: build, status, maint, active, clear, probe, sim_nack, perf, stats, stats reset, load 256, load 1024, load 4096, uart stats, uart reset, mem
+[DIAG] begin kernel
+[DIAG_INVERT] mutex=0 trial=1 wait_us=19148 wake_us=118
+[DIAG_INVERT] mutex=0 trial=2 wait_us=19189 wake_us=114
+[DIAG_INVERT] mutex=0 trial=3 wait_us=19192 wake_us=114
+[DIAG_INVERT] mutex=0 trial=4 wait_us=19192 wake_us=114
+[DIAG_INVERT] mutex=0 trial=5 wait_us=19193 wake_us=114
+[DIAG_INVERT] mutex=0 trial=6 wait_us=19195 wake_us=114
+[DIAG_INVERT] mutex=0 trial=7 wait_us=19197 wake_us=114
+[DIAG_INVERT] mutex=0 trial=8 wait_us=19197 wake_us=114
+[DIAG_INVERT] mutex=0 trial=9 wait_us=19199 wake_us=114
+[DIAG_INVERT] mutex=0 trial=10 wait_us=19199 wake_us=114
+[DIAG_INVERT] mutex=0 trial=11 wait_us=19200 wake_us=114
+[DIAG_INVERT] mutex=0 trial=12 wait_us=19201 wake_us=114
+[DIAG_INVERT] mutex=0 trial=13 wait_us=19201 wake_us=114
+[DIAG_INVERT] mutex=0 trial=14 wait_us=19203 wake_us=114
+[DIAG_INVERT] mutex=0 trial=15 wait_us=19203 wake_us=114
+[DIAG_INVERT] mutex=0 trial=16 wait_us=19206 wake_us=114
+[DIAG_INVERT] mutex=0 trial=17 wait_us=19207 wake_us=114
+[DIAG_INVERT] mutex=0 trial=18 wait_us=19208 wake_us=114
+[DIAG_INVERT] mutex=0 trial=19 wait_us=19209 wake_us=114
+[DIAG_INVERT] mutex=0 trial=20 wait_us=19211 wake_us=114
+[DIAG_INVERT] mutex=0 trial=21 wait_us=19212 wake_us=114
+[DIAG_INVERT] mutex=0 trial=22 wait_us=19213 wake_us=114
+[DIAG_INVERT] mutex=0 trial=23 wait_us=19212 wake_us=114
+[DIAG_INVERT] mutex=0 trial=24 wait_us=19214 wake_us=114
+[DIAG_INVERT] mutex=0 trial=25 wait_us=19214 wake_us=114
+[DIAG_INVERT] mutex=0 trial=26 wait_us=19217 wake_us=114
+[DIAG_INVERT] mutex=0 trial=27 wait_us=19216 wake_us=114
+[DIAG_INVERT] mutex=0 trial=28 wait_us=19218 wake_us=114
+[DIAG_INVERT] mutex=0 trial=29 wait_us=19218 wake_us=114
+[DIAG_INVERT] mutex=0 trial=30 wait_us=19220 wake_us=114
+[DIAG_INVERT] mutex=1 trial=1 wait_us=4232 wake_us=118
+[DIAG_INVERT] mutex=1 trial=2 wait_us=4237 wake_us=115
+[DIAG_INVERT] mutex=1 trial=3 wait_us=4237 wake_us=115
+[DIAG_INVERT] mutex=1 trial=4 wait_us=4239 wake_us=115
+[DIAG_INVERT] mutex=1 trial=5 wait_us=4239 wake_us=115
+[DIAG_INVERT] mutex=1 trial=6 wait_us=4239 wake_us=115
+[DIAG_INVERT] mutex=1 trial=7 wait_us=4242 wake_us=115
+[DIAG_INVERT] mutex=1 trial=8 wait_us=4242 wake_us=115
+[DIAG_INVERT] mutex=1 trial=9 wait_us=4242 wake_us=115
+[DIAG_INVERT] mutex=1 trial=10 wait_us=4242 wake_us=115
+[DIAG_INVERT] mutex=1 trial=11 wait_us=4244 wake_us=115
+[DIAG_INVERT] mutex=1 trial=12 wait_us=4244 wake_us=115
+[DIAG_INVERT] mutex=1 trial=13 wait_us=4244 wake_us=115
+[DIAG_INVERT] mutex=1 trial=14 wait_us=4247 wake_us=115
+[DIAG_INVERT] mutex=1 trial=15 wait_us=4247 wake_us=115
+[DIAG_INVERT] mutex=1 trial=16 wait_us=4247 wake_us=115
+[DIAG_INVERT] mutex=1 trial=17 wait_us=4248 wake_us=115
+[DIAG_INVERT] mutex=1 trial=18 wait_us=4249 wake_us=115
+[DIAG_INVERT] mutex=1 trial=19 wait_us=4248 wake_us=115
+[DIAG_INVERT] mutex=1 trial=20 wait_us=4251 wake_us=115
+[DIAG_INVERT] mutex=1 trial=21 wait_us=4251 wake_us=115
+[DIAG_INVERT] mutex=1 trial=22 wait_us=4253 wake_us=115
+[DIAG_INVERT] mutex=1 trial=23 wait_us=4254 wake_us=115
+[DIAG_INVERT] mutex=1 trial=24 wait_us=4254 wake_us=115
+[DIAG_INVERT] mutex=1 trial=25 wait_us=4254 wake_us=115
+[DIAG_INVERT] mutex=1 trial=26 wait_us=4256 wake_us=115
+[DIAG_INVERT] mutex=1 trial=27 wait_us=4256 wake_us=115
+[DIAG_INVERT] mutex=1 trial=28 wait_us=4256 wake_us=115
+[DIAG_INVERT] mutex=1 trial=29 wait_us=4258 wake_us=115
+[DIAG_INVERT] mutex=1 trial=30 wait_us=4258 wake_us=115
+[DIAG_IRQ] trial=1 latency_us=116
+[DIAG_IRQ] trial=2 latency_us=118
+[DIAG_IRQ] trial=3 latency_us=118
+[DIAG_IRQ] trial=4 latency_us=118
+[DIAG_IRQ] trial=5 latency_us=118
+[DIAG_IRQ] trial=6 latency_us=118
+[DIAG_IRQ] trial=7 latency_us=118
+[DIAG_IRQ] trial=8 latency_us=118
+[DIAG_IRQ] trial=9 latency_us=118
+[DIAG_IRQ] trial=10 latency_us=118
+[DIAG_IRQ] trial=11 latency_us=118
+[DIAG_IRQ] trial=12 latency_us=118
+[DIAG_IRQ] trial=13 latency_us=118
+[DIAG_IRQ] trial=14 latency_us=118
+[DIAG_IRQ] trial=15 latency_us=118
+[DIAG_IRQ] trial=16 latency_us=118
+[DIAG_IRQ] trial=17 latency_us=118
+[DIAG_IRQ] trial=18 latency_us=118
+[DIAG_IRQ] trial=19 latency_us=118
+[DIAG_IRQ] trial=20 latency_us=118
+[DIAG_IRQ] trial=21 latency_us=118
+[DIAG_IRQ] trial=22 latency_us=118
+[DIAG_IRQ] trial=23 latency_us=118
+[DIAG_IRQ] trial=24 latency_us=118
+[DIAG_IRQ] trial=25 latency_us=118
+[DIAG_IRQ] trial=26 latency_us=118
+[DIAG_IRQ] trial=27 latency_us=118
+[DIAG_IRQ] trial=28 latency_us=118
+[DIAG_IRQ] trial=29 latency_us=118
+[DIAG_IRQ] trial=30 latency_us=118
+[DIAG_STARVE] window_us=149422 high_us=149483 middle_us=0 idle_us=0
+[DIAG_QUEUE] attempts=40 held=4 dropped=36 wait_ticks=0
+[DIAG] done kernel

@@ -1,0 +1,7 @@
+{
+  "scenario": "breakpoint",
+  "identity": "lab4-rx-trace",
+  "elf_sha256": "7cb83243992c6f1a423946ae2a94745fcc1ba8d97992ed4a55bf14255be58b99",
+  "script_exit_code": 0,
+  "vcd_last_edge_ms": 154461.986775
+}

@@ -1,0 +1,327 @@
+{
+  "capture_end_ms": 210420.701025,
+  "bytes": 168614,
+  "uart_framing_errors": 0,
+  "boot_count": 1,
+  "door_pulses_under_50ms": 1,
+  "door": [
+    {
+      "start_ns": 4200000000,
+      "hold_ms": 34.0,
+      "during_load": false,
+      "marker_ms": null,
+      "uart_ms": null
+    },
+    {
+      "start_ns": 6080000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 53.477525,
+      "uart_ms": 430.948475
+    },
+    {
+      "start_ns": 11611000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 51.03715,
+      "uart_ms": 54.40725
+    },
+    {
+      "start_ns": 17142000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 60.025825,
+      "uart_ms": 362.857175
+    },
+    {
+      "start_ns": 18200000000,
+      "hold_ms": 350.0,
+      "during_load": false,
+      "marker_ms": null,
+      "uart_ms": null
+    },
+    {
+      "start_ns": 22673000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 59.170375,
+      "uart_ms": 63.899275
+    },
+    {
+      "start_ns": 28204000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 58.008525,
+      "uart_ms": 318.967725
+    },
+    {
+      "start_ns": 33735000000,
+      "hold_ms": 730.000025,
+      "during_load": false,
+      "marker_ms": 57.140125,
+      "uart_ms": 61.875775
+    },
+    {
+      "start_ns": 39266000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 55.991525,
+      "uart_ms": 245.082025
+    },
+    {
+      "start_ns": 44607000000,
+      "hold_ms": 730.000025,
+      "during_load": false,
+      "marker_ms": 54.973525,
+      "uart_ms": 58.4075
+    },
+    {
+      "start_ns": 50138000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 54.105625,
+      "uart_ms": 366.799275
+    },
+    {
+      "start_ns": 55669000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 52.957775,
+      "uart_ms": 56.394025
+    },
+    {
+      "start_ns": 56700000000,
+      "hold_ms": 350.0,
+      "during_load": false,
+      "marker_ms": null,
+      "uart_ms": null
+    },
+    {
+      "start_ns": 61200000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 52.082875,
+      "uart_ms": 314.54115
+    },
+    {
+      "start_ns": 66731000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 50.927275,
+      "uart_ms": 54.373275
+    },
+    {
+      "start_ns": 72262000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 59.922525,
+      "uart_ms": 249.1173
+    },
+    {
+      "start_ns": 77603000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 58.904775,
+      "uart_ms": 62.358775
+    },
+    {
+      "start_ns": 83134000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 58.036125,
+      "uart_ms": 370.824425
+    },
+    {
+      "start_ns": 88665000025,
+      "hold_ms": 729.999975,
+      "during_load": false,
+      "marker_ms": 56.889,
+      "uart_ms": 60.34625
+    },
+    {
+      "start_ns": 94196000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 56.0129,
+      "uart_ms": 318.368
+    },
+    {
+      "start_ns": 95200000000,
+      "hold_ms": 350.0,
+      "during_load": false,
+      "marker_ms": null,
+      "uart_ms": null
+    },
+    {
+      "start_ns": 99727000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 54.858775,
+      "uart_ms": 58.310025
+    },
+    {
+      "start_ns": 105258000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 53.996375,
+      "uart_ms": 253.237425
+    },
+    {
+      "start_ns": 110599000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 52.980125,
+      "uart_ms": 57.806275
+    },
+    {
+      "start_ns": 116130000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 51.823775,
+      "uart_ms": 374.759675
+    },
+    {
+      "start_ns": 121661000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 50.964375,
+      "uart_ms": 55.789025
+    },
+    {
+      "start_ns": 127192000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 59.946275,
+      "uart_ms": 322.397675
+    },
+    {
+      "start_ns": 132723000025,
+      "hold_ms": 729.999975,
+      "during_load": false,
+      "marker_ms": 58.78975,
+      "uart_ms": 62.2995
+    },
+    {
+      "start_ns": 133700000000,
+      "hold_ms": 350.0,
+      "during_load": false,
+      "marker_ms": null,
+      "uart_ms": null
+    },
+    {
+      "start_ns": 138254000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 57.929525,
+      "uart_ms": 267.124025
+    },
+    {
+      "start_ns": 143595000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 56.911525,
+      "uart_ms": 61.742025
+    },
+    {
+      "start_ns": 149126000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 55.75555,
+      "uart_ms": 388.687525
+    },
+    {
+      "start_ns": 154657000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 54.89455,
+      "uart_ms": 59.728025
+    },
+    {
+      "start_ns": 160188000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 53.733775,
+      "uart_ms": 326.331175
+    },
+    {
+      "start_ns": 165719000000,
+      "hold_ms": 730.000025,
+      "during_load": false,
+      "marker_ms": 52.864275,
+      "uart_ms": 57.69955
+    },
+    {
+      "start_ns": 171250000000,
+      "hold_ms": 730.0,
+      "during_load": true,
+      "marker_ms": 51.717025,
+      "uart_ms": 281.204025
+    },
+    {
+      "start_ns": 172200000000,
+      "hold_ms": 350.0,
+      "during_load": false,
+      "marker_ms": null,
+      "uart_ms": null
+    },
+    {
+      "start_ns": 176591000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 50.693425,
+      "uart_ms": 54.242025
+    },
+    {
+      "start_ns": 182122000025,
+      "hold_ms": 729.999975,
+      "during_load": true,
+      "marker_ms": 59.68185,
+      "uart_ms": 382.62465
+    },
+    {
+      "start_ns": 187653000000,
+      "hold_ms": 730.0,
+      "during_load": false,
+      "marker_ms": 58.8258,
+      "uart_ms": 63.6778
+    }
+  ],
+  "door_loaded_marker_ms": {
+    "n": 17,
+    "min": 51.717025,
+    "mean": 56.0146,
+    "max": 60.025825
+  },
+  "door_loaded_uart_ms": {
+    "n": 17,
+    "min": 245.082025,
+    "mean": 327.8748,
+    "max": 430.948475
+  },
+  "bursts_on_wire": 34,
+  "adc_period_ms": {
+    "n": 9399,
+    "min": 17.10265,
+    "mean": 20.0,
+    "max": 22.894525
+  },
+  "imu_period_ms": {
+    "n": 9399,
+    "min": 15.4199,
+    "mean": 19.9997,
+    "max": 24.237325
+  },
+  "tick_width_us": {
+    "n": 18800,
+    "min": 34.45,
+    "mean": 43.3586,
+    "max": 68.0
+  },
+  "tick_body_share_pct": 0.4336,
+  "tick_period_us": {
+    "n": 18799,
+    "min": 9971.425,
+    "mean": 9999.9792,
+    "max": 10028.725
+  }
+}

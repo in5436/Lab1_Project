@@ -1,0 +1,76 @@
+{
+  "alarms": {
+    "DOOR OPENED": [
+      {
+        "mcu_ms": 5560,
+        "wire_ms": 5562.7451
+      },
+      {
+        "mcu_ms": 11260,
+        "wire_ms": 11262.60635
+      }
+    ],
+    "HIGH TEMPERATURE": [
+      {
+        "mcu_ms": 5600,
+        "wire_ms": 5603.040075
+      }
+    ],
+    "SHOCK DETECTED": [
+      {
+        "mcu_ms": 5800,
+        "wire_ms": 5803.262425
+      },
+      {
+        "mcu_ms": 11400,
+        "wire_ms": 11403.12375
+      }
+    ]
+  },
+  "modes_wire_ms": {
+    "MAINTENANCE": 17017.885775,
+    "ACTIVE": 26013.7231
+  },
+  "door_events_ms": [
+    [
+      4800.0,
+      4834.0
+    ],
+    [
+      5500.0,
+      6250.0
+    ],
+    [
+      8200.0,
+      8800.0
+    ],
+    [
+      11200.0,
+      11850.0
+    ],
+    [
+      19000.0,
+      19700.0
+    ]
+  ],
+  "marker_events_ms": [
+    5562.16685,
+    11262.0151
+  ],
+  "active_led_toggle_ms": {
+    "n": 37,
+    "min": 90.92420000000038,
+    "mean": 99.9996,
+    "max": 109.06840000000011
+  },
+  "maint_led_toggle_ms": {
+    "n": 16,
+    "min": 490.7311499999996,
+    "mean": 499.411,
+    "max": 509.0671500000026
+  },
+  "latched_led_edges_until_maint": [],
+  "maint_telemetry_rows": 9,
+  "maintenance_alarm_count": 0,
+  "wire_framing_errors": 0
+}

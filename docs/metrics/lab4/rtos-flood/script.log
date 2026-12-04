@@ -1,0 +1,13 @@
+Saving: evidence/rtos-flood/uart.log
+          evidence/rtos-flood/uart-actions.csv
+          evidence/rtos-flood/uart-summary.csv
+Detected firmware: lab4-metrics41
+CONTROL: status 20/20, host RTT avg=21.17 ms
+FLOOD ONLY: status 6/100, missing=94, uart=None
+WARNING: no UART reset ACK for loaded phase
+LOADED FLOOD: status 5/100, missing=95, uart=None
+WARNING: [STATS] final block not received
+Done. Send these three files for review:
+evidence/rtos-flood/uart.log
+evidence/rtos-flood/uart-actions.csv
+evidence/rtos-flood/uart-summary.csv

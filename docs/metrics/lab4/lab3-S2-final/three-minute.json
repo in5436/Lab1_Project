@@ -1,0 +1,15 @@
+{
+  "requested_mcu_ms": 3600000,
+  "timestamp_count": 181,
+  "boot_count": 0,
+  "largest_telemetry_gap_ms": 1001,
+  "clock_reversals": 0,
+  "saw_stats": false,
+  "saw_memory": false,
+  "saw_tasks": false,
+  "saw_uart_stats": false,
+  "fatal_count": 0,
+  "last_mcu_ms": 184000,
+  "startup_summaries": 0,
+  "first_mcu_ms": 4000
+}

@@ -1,0 +1,34 @@
+{
+  "capture_end_ms": 3842.314475,
+  "bytes": 5250,
+  "uart_framing_errors": 0,
+  "boot_count": 1,
+  "door_pulses_under_50ms": 0,
+  "door": [],
+  "door_loaded_marker_ms": {
+    "n": 0
+  },
+  "door_loaded_uart_ms": {
+    "n": 0
+  },
+  "bursts_on_wire": 0,
+  "adc_period_ms": {
+    "n": 0
+  },
+  "imu_period_ms": {
+    "n": 0
+  },
+  "tick_width_us": {
+    "n": 842,
+    "min": 15.375,
+    "mean": 16.4964,
+    "max": 34.5
+  },
+  "tick_body_share_pct": 1.649,
+  "tick_period_us": {
+    "n": 841,
+    "min": 999.75,
+    "mean": 999.9792,
+    "max": 1000.175
+  }
+}

@@ -1,0 +1,99 @@
+status=OK
+[FIRST_SAMPLE] sensor=LM35_ADC uptime_ms=31
+[SELF-TEST] LM35_ADC ch=IN0 raw=310 temp=24.9C status=OK
+[SELF-TEST] DOOR_SW pin=PA1 level=0 state=CLOSED status=OK
+System Init OK | Mode=ACTIVE | Commands: build, status, maint, active, clear, probe, sim_nack, perf, stats, stats reset, load 256, load 1024, load 4096, uart stats, uart reset, mem
+[TELEMETRY] ts=1004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=2004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=3004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=4004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[BUILD] git=lab4-metrics41 clock_hz=48000000 baud=115200
+[TELEMETRY] ts=5004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[ALARM] DOOR OPENED | ts=5549 ms pin=PA1
+EVT t_us=5499220 name=door_open_observed
+EVT t_us=5549462 name=door_response
+[ALARM] HIGH TEMPERATURE | ts=5609 ms temp=61.8C
+[ALARM] SHOCK DETECTED | ts=5814 ms ax=1750 ay=0 az=1000 mg
+[TELEMETRY] ts=6004 ms mode=ACTIVE temp=61.8C door=OPEN ax=1750 ay=0 az=1000 mg
+[STATS] reset=OK
+[TELEMETRY] ts=7004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[UART_RX] reset=OK
+[TELEMETRY] ts=8004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=9004 ms mode=ACTIVE temp=61.8C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=10004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=11004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[ALARM] DOOR OPENED | ts=11249 ms pin=PA1
+EVT t_us=11199220 name=door_open_observed
+EVT t_us=11249466 name=door_response
+[ALARM] SHOCK DETECTED | ts=11414 ms ax=1750 ay=0 az=1000 mg
+[TELEMETRY] ts=12004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=1750 ay=0 az=1000 mg
+[TELEMETRY] ts=13004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=14004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=15004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=16004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=17004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[MODE] ts=17029 ms mode=MAINTENANCE
+[TELEMETRY] ts=18004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=19004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=20004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=21004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=22004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=23004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=24004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=25004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=26004 ms mode=MAINT temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[MODE] ts=26023 ms mode=ACTIVE
+[TELEMETRY] ts=27004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[INFO] ts=27023 ms alarms_cleared=1
+[TELEMETRY] ts=28004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=29004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=29018 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg alarms=5
+[TELEMETRY] ts=30004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=31004 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=32003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=33003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=34003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=35003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=36003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=37003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATS] window_ms=30999
+[TIME] hal_window_ms=30999 backward_reads=544
+[TASK] name=UART_CMD n=5 min_us=500 avg_us=1191 max_us=2648
+[TASK] name=ADC n=1550 min_us=90 avg_us=90 max_us=96
+[PERIOD] name=ADC n=1549 min_us=18963 avg_us=19999 max_us=21037 jitter_max_us=1037 missed=0 late_max_ms=3 deadline_miss=0 overruns=0
+[TASK] name=IMU n=1550 min_us=1061 avg_us=1063 max_us=1069
+[PERIOD] name=IMU n=1549 min_us=16914 avg_us=20000 max_us=23087 jitter_max_us=3087 missed=0 late_max_ms=3 deadline_miss=0 overruns=0
+[TASK] name=LOGIC n=6200 min_us=85 avg_us=91 max_us=3181
+[TASK] name=LED_SAMPLE n=6200 min_us=37 avg_us=49 max_us=67
+[TASK] name=TELEMETRY n=31 min_us=2314 avg_us=2340 max_us=2413
+[PERIOD] name=TELEMETRY n=30 min_us=999991 avg_us=1000000 max_us=1000010 jitter_max_us=10 missed=0 late_max_ms=4 deadline_miss=0 overruns=0
+[TASK] name=LOOP_SAMPLE n=6199 min_us=299 avg_us=378 max_us=3556
+[TELEMETRY] ts=38003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=39003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[MEM] stack_reserved=1024 depth_est=584 spare=440 state=MEASURED
+[MEM] heap_brk_used=1468 heap_room=932 heap_min_reserve=512
+[RTOS_HEAP] total=6400 free=392 min_free=392
+[RTOS_STACK] name=Monitor free_min_bytes=600
+[RTOS_STACK] name=Imu free_min_bytes=368
+[RTOS_STACK] name=UartRx free_min_bytes=460
+[RTOS_STACK] name=UartTx free_min_bytes=364
+[RTOS_STACK] name=Idle free_min_bytes=428
+[TELEMETRY] ts=40003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=41003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[UART_RX] bytes=54 lines=7 overrun_events=0 long_lines=0 ring_dropped=0 cmd_dropped=0
+[UART_TX] dropped=0
+[TELEMETRY] ts=42003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=43003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[PERF] tick_ms=43023 timer_us=43024255
+[TELEMETRY] ts=44003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=45003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TASKS] elapsed_us=45027379 tick_hz=1000 count=5
+[RTOS_TASK] name=Monitor priority=4 run_us=4820199 free_min_words=150
+[RTOS_TASK] name=IDLE priority=0 run_us=37380574 free_min_words=107
+[RTOS_TASK] name=Imu priority=3 run_us=2208235 free_min_words=92
+[RTOS_TASK] name=UartTx priority=1 run_us=606944 free_min_words=91
+[RTOS_TASK] name=UartRx priority=2 run_us=8366 free_min_words=115
+[TELEMETRY] ts=46003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=47003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=48003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=49003 ms mode=ACTIVE temp=24.9C door=CLOSED ax=0 ay=0 az=1000 mg

@@ -1,0 +1,70 @@
+{
+  "lab3-rebuild": {
+    "platform.o": [
+      5227,
+      151
+    ],
+    "perf.o": [
+      1454,
+      512
+    ],
+    "kernel total": [
+      0,
+      0
+    ]
+  },
+  "rtos-metrics-build": {
+    "tasks.o": [
+      3243,
+      248
+    ],
+    "queue.o": [
+      1104,
+      0
+    ],
+    "list.o": [
+      104,
+      0
+    ],
+    "port.o": [
+      518,
+      4
+    ],
+    "portasm.o": [
+      170,
+      0
+    ],
+    "heap_4.o": [
+      540,
+      6428
+    ],
+    "rtos_app.o": [
+      1024,
+      200
+    ],
+    "rtos_uart.o": [
+      777,
+      159
+    ],
+    "rtos_rx.o": [
+      648,
+      168
+    ],
+    "rtos_imu.o": [
+      348,
+      12
+    ],
+    "platform.o": [
+      4723,
+      97
+    ],
+    "perf.o": [
+      1288,
+      1029
+    ],
+    "kernel total": [
+      5679,
+      6680
+    ]
+  }
+}

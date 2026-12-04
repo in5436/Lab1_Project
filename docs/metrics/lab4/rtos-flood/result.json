@@ -1,0 +1,7 @@
+{
+  "scenario": "flood",
+  "identity": "lab4-metrics41",
+  "elf_sha256": "6c8c5ae530a4b7543ed17f39e38c7bca407aa660c0261af4b3a189b08ae814c8",
+  "script_exit_code": 0,
+  "vcd_last_edge_ms": 70383.610175
+}

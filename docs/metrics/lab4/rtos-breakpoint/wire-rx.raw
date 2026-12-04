@@ -1,0 +1,58 @@
+build
+stats reset
+stats
+stats reset
+load 256
+load 256
+load 256
+load 256
+load 256
+load 256
+load 256
+load 256
+load 256
+stats
+stats reset
+load 512
+load 512
+load 512
+load 512
+load 512
+load 512
+load 512
+load 512
+load 512
+stats
+stats reset
+load 1024
+load 1024
+load 1024
+load 1024
+load 1024
+load 1024
+load 1024
+load 1024
+load 1024
+stats
+stats reset
+load 2048
+load 2048
+load 2048
+load 2048
+load 2048
+load 2048
+load 2048
+load 2048
+load 2048
+stats
+stats reset
+load 4096
+load 4096
+load 4096
+load 4096
+load 4096
+load 4096
+load 4096
+load 4096
+load 4096
+stats

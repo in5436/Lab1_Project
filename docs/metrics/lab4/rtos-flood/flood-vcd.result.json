@@ -1,0 +1,41 @@
+{
+  "wire_status_commands": 220,
+  "tx_framing_errors": 0,
+  "rx_framing_errors": 2,
+  "wire_responses": {
+    "control": 20,
+    "flood_only": 11,
+    "flood_during_load": 10
+  },
+  "phase_starts_ms": {
+    "control": 6338.343075,
+    "flood_only": 8013.064275,
+    "flood_during_load": 34855.1242
+  },
+  "uart_counters": [
+    {
+      "at_ms": 6343.071,
+      "line": "[UART_RX] reset=OK"
+    },
+    {
+      "at_ms": 7985.335,
+      "line": "[UART_RX] bytes=151 lines=21 overrun_events=0 long_lines=0 ring_dropped=0 cmd_dropped=0"
+    },
+    {
+      "at_ms": 7996.582,
+      "line": "[UART_TX] dropped=0"
+    },
+    {
+      "at_ms": 8021.192,
+      "line": "[UART_RX] reset=OK"
+    },
+    {
+      "at_ms": 38880.638,
+      "line": "[UART_RX] bytes=805 lines=110 overrun_events=0 long_lines=0 ring_dropped=0 cmd_dropped=26"
+    },
+    {
+      "at_ms": 38890.617,
+      "line": "[UART_TX] dropped=69"
+    }
+  ]
+}

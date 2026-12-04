@@ -1,0 +1,93 @@
+[TELEMETRY] ts=4130 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=5019 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=6083 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=7147 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=8035 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=9099 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=10163 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[FIRST_SAMPLE] sensor=MPU6050 uptime_ms=10174
+[TELEMETRY] ts=11001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=12001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=13001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATS] window_ms=13010
+[LOAD] mode=BUSY_LOOP work_min_pct=77.8
+[TASK] name=UART_CMD n=0 min_us=0 avg_us=0 max_us=0
+[TASK] name=ADC n=199 min_us=72 avg_us=72 max_us=75
+[PERIOD] name=ADC n=198 min_us=8419 avg_us=64486 max_us=185009 jitter_max_us=165009 missed=451 late_max_ms=211 deadline_miss=0 overruns=0
+[TASK] name=IMU n=199 min_us=1073 avg_us=50152 max_us=175484
+[PERIOD] name=IMU n=198 min_us=7001 avg_us=64486 max_us=185011 jitter_max_us=165011 missed=451 late_max_ms=211 deadline_miss=56 overruns=56
+[TASK] name=LOGIC n=204 min_us=48 avg_us=85 max_us=4127
+[TASK] name=LED_SAMPLE n=2838 min_us=22 avg_us=29 max_us=32
+[TASK] name=TELEMETRY n=13 min_us=9008 avg_us=9052 max_us=9130
+[PERIOD] name=TELEMETRY n=12 min_us=837770 avg_us=990547 max_us=1064061 jitter_max_us=162230 missed=0 late_max_ms=163 deadline_miss=0 overruns=0
+[TASK] name=LOOP_SAMPLE n=36617 min_us=43 avg_us=325 max_us=184984
+[TELEMETRY] ts=14001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=15000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=16001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=17000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=18000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=18012 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=19001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=20000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=21001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=22001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=23000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=24001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATS] window_ms=24010
+[LOAD] mode=BUSY_LOOP work_min_pct=45.4
+[TASK] name=UART_CMD n=1 min_us=9941 avg_us=9941 max_us=9941
+[TASK] name=ADC n=745 min_us=72 avg_us=72 max_us=75
+[PERIOD] name=ADC n=744 min_us=6269 avg_us=31946 max_us=185009 jitter_max_us=165009 missed=455 late_max_ms=211 deadline_miss=0 overruns=0
+[TASK] name=IMU n=745 min_us=1072 avg_us=14182 max_us=175484
+[PERIOD] name=IMU n=744 min_us=6268 avg_us=31946 max_us=185011 jitter_max_us=165011 missed=455 late_max_ms=211 deadline_miss=56 overruns=56
+[TASK] name=LOGIC n=792 min_us=48 avg_us=75 max_us=4127
+[TASK] name=LED_SAMPLE n=13506 min_us=22 avg_us=29 max_us=34
+[TASK] name=TELEMETRY n=24 min_us=9008 avg_us=9088 max_us=9139
+[PERIOD] name=TELEMETRY n=23 min_us=837770 avg_us=995060 max_us=1064061 jitter_max_us=162230 missed=0 late_max_ms=163 deadline_miss=0 overruns=0
+[TASK] name=LOOP_SAMPLE n=177422 min_us=43 avg_us=110 max_us=184984
+[TELEMETRY] ts=25001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=26001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=27001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=28001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=29000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=30001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=31000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=32001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=33001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATUS] ts=33017 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg alarms=0
+[TELEMETRY] ts=34001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=35000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=36001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=37001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[PROBE] addr=0x68 who_am_i=0x68 raw=0000_0000_4000 ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=38001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=39000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=40001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=41001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=42001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[STATS] window_ms=42014
+[LOAD] mode=BUSY_LOOP work_min_pct=29.0
+[TASK] name=UART_CMD n=3 min_us=9941 avg_us=10104 max_us=10420
+[TASK] name=ADC n=1641 min_us=71 avg_us=72 max_us=75
+[PERIOD] name=ADC n=1640 min_us=4206 avg_us=25474 max_us=185009 jitter_max_us=165009 missed=459 late_max_ms=211 deadline_miss=0 overruns=0
+[TASK] name=IMU n=1641 min_us=1071 avg_us=7024 max_us=175484
+[PERIOD] name=IMU n=1640 min_us=4203 avg_us=25468 max_us=185011 jitter_max_us=165011 missed=459 late_max_ms=211 deadline_miss=56 overruns=56
+[TASK] name=LOGIC n=1729 min_us=48 avg_us=73 max_us=4127
+[TASK] name=LED_SAMPLE n=30979 min_us=22 avg_us=32 max_us=39
+[TASK] name=TELEMETRY n=42 min_us=9008 avg_us=9111 max_us=9145
+[PERIOD] name=TELEMETRY n=41 min_us=837770 avg_us=997215 max_us=1064061 jitter_max_us=162230 missed=0 late_max_ms=163 deadline_miss=0 overruns=0
+[TASK] name=LOOP_SAMPLE n=393996 min_us=43 avg_us=82 max_us=184984
+[TELEMETRY] ts=43001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=44001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[MEM] stack_reserved=1024 depth_est=672 spare=352 state=MEASURED
+[MEM] heap_brk_used=1468 heap_room=8620 heap_min_reserve=512
+[TELEMETRY] ts=45001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=46001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[UART_RX] bytes=62 lines=8 overrun_events=0 long_lines=0
+[TELEMETRY] ts=47001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=48000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[PERF] tick_ms=48017 timer_us=48014852
+[TELEMETRY] ts=49000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=50001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=51001 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg
+[TELEMETRY] ts=52000 ms mode=ACTIVE temp=25.1C door=CLOSED ax=0 ay=0 az=1000 mg

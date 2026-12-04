@@ -1,0 +1,7 @@
+Ûstatus=OK
+[FIRST_SAMPLE] sensor=LM35_ADC uptime_ms=32
+[SELF-TEST] LM35_ADC ch=IN0 raw=312 temp=25.1C status=OK
+[SELF-TEST] DOOR_SW pin=PA1 level=0 state=CLOSED status=OK
+System Init OK | Mode=ACTIVE | Commands: build, status, maint, active, clear, probe, sim_nack, perf, stats, stats reset, load 256, load 1024, load 4096, uart stats, uart reset, mem
+[DIAG] stack trial entered
+[DIAG_STACK] words=176 free_words=73 sum=26796

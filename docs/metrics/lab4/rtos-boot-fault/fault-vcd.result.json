@@ -1,0 +1,53 @@
+{
+  "capture_ms": 51442.799275,
+  "sda_low_start_ms": 0.0,
+  "sda_high_after_ms": 10000.0,
+  "adc_releases_during_low": 490,
+  "adc_gaps_ms": {
+    "n": 489,
+    "min": 19.999075000000005,
+    "mean": 20.0773,
+    "max": 57.99912499999999
+  },
+  "adc_lost_from_gaps": 2,
+  "successful_reads_before": 0,
+  "first_imu_reads_after": [
+    {
+      "ms": 10164.80605,
+      "bytes": [
+        209,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "ms": 10173.099075,
+      "bytes": [
+        209,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "ms": 10193.100825,
+      "bytes": [
+        209,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0
+      ]
+    }
+  ],
+  "first_read_after_release_ms": 164.80604999999923
+}

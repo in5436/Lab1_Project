@@ -1,0 +1,130 @@
+{
+  "restart_origin_ms": 6000,
+  "uart_framing_errors": 0,
+  "stages": [
+    {
+      "requested_size": 0,
+      "from_ms": 7000,
+      "to_ms": 27000,
+      "expected_bursts_observed": 0,
+      "all_bursts": {},
+      "imu_period_ms": {
+        "n": 999,
+        "min": 10.791224999997212,
+        "mean": 19.9905,
+        "max": 29.22622499999852
+      },
+      "adc_period_ms": {
+        "n": 999,
+        "min": 9.582225000000108,
+        "mean": 19.9905,
+        "max": 29.225224999998318
+      }
+    },
+    {
+      "requested_size": 256,
+      "from_ms": 32000,
+      "to_ms": 52000,
+      "expected_bursts_observed": 9,
+      "all_bursts": {
+        "256": 9
+      },
+      "imu_period_ms": {
+        "n": 996,
+        "min": 1.8992999999973108,
+        "mean": 20.0599,
+        "max": 53.9073750000025
+      },
+      "adc_period_ms": {
+        "n": 996,
+        "min": 1.8980999999985215,
+        "mean": 20.0599,
+        "max": 53.896600000000035
+      }
+    },
+    {
+      "requested_size": 512,
+      "from_ms": 57000,
+      "to_ms": 77000,
+      "expected_bursts_observed": 4,
+      "all_bursts": {
+        "512": 4
+      },
+      "imu_period_ms": {
+        "n": 991,
+        "min": 1.9686999999976251,
+        "mean": 20.161,
+        "max": 78.02689999999711
+      },
+      "adc_period_ms": {
+        "n": 991,
+        "min": 1.9721500000014203,
+        "mean": 20.161,
+        "max": 78.02294999999867
+      }
+    },
+    {
+      "requested_size": 1024,
+      "from_ms": 82000,
+      "to_ms": 102000,
+      "expected_bursts_observed": 8,
+      "all_bursts": {
+        "1024": 8
+      },
+      "imu_period_ms": {
+        "n": 966,
+        "min": 4.820699999996577,
+        "mean": 20.694,
+        "max": 123.38997499999823
+      },
+      "adc_period_ms": {
+        "n": 966,
+        "min": 4.8224000000045635,
+        "mean": 20.694,
+        "max": 123.38152500000433
+      }
+    },
+    {
+      "requested_size": 2048,
+      "from_ms": 107000,
+      "to_ms": 127000,
+      "expected_bursts_observed": 6,
+      "all_bursts": {
+        "2048": 6
+      },
+      "imu_period_ms": {
+        "n": 943,
+        "min": 10.688500000003842,
+        "mean": 21.1872,
+        "max": 220.96347499999683
+      },
+      "adc_period_ms": {
+        "n": 943,
+        "min": 9.41672500000277,
+        "mean": 21.1872,
+        "max": 220.95527500000026
+      }
+    },
+    {
+      "requested_size": 4096,
+      "from_ms": 132000,
+      "to_ms": 152000,
+      "expected_bursts_observed": 7,
+      "all_bursts": {
+        "4096": 7
+      },
+      "imu_period_ms": {
+        "n": 865,
+        "min": 5.525049999996554,
+        "mean": 23.0747,
+        "max": 414.45120000001043
+      },
+      "adc_period_ms": {
+        "n": 866,
+        "min": 5.536649999994552,
+        "mean": 23.0589,
+        "max": 414.4373499999929
+      }
+    }
+  ]
+}

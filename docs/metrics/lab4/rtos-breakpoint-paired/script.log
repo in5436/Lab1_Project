@@ -1,0 +1,17 @@
+MCU timestamp at start: 6004 ms
+[0s] initial: build
+[1s] baseline: stats reset
+[21s] baseline: stats
+[27s] burst_256: stats reset
+[47s] burst_256: stats
+[52s] burst_512: stats reset
+[72s] burst_512: stats
+[77s] burst_1024: stats reset
+[97s] burst_1024: stats
+[102s] burst_2048: stats reset
+[122s] burst_2048: stats
+[127s] burst_4096: stats reset
+[147s] burst_4096: stats
+Breakpoint ramp finished.
+UART log: evidence/rtos-breakpoint-paired/uart.log
+Action timeline: evidence/rtos-breakpoint-paired/uart-actions.csv

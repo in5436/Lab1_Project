@@ -1,0 +1,77 @@
+{
+  "elf_sha256": "6c8c5ae530a4b7543ed17f39e38c7bca407aa660c0261af4b3a189b08ae814c8",
+  "diagram_sha256": "a3c58366c113ba8bb7f071969c7ff7f559b62d4c10fea9c72b0a089969d363f2",
+  "version": "FreeRTOS",
+  "mode": "s2",
+  "started_utc": "2026-12-04T07:06:23Z",
+  "requested_mcu_ms": 3600000,
+  "timestamp_count": 3617,
+  "boot_count": 0,
+  "largest_telemetry_gap_ms": 1005,
+  "clock_reversals": 0,
+  "saw_stats": true,
+  "saw_memory": true,
+  "saw_tasks": true,
+  "saw_uart_stats": true,
+  "fatal_count": 0,
+  "last_mcu_ms": 3620004,
+  "startup_summaries": 0,
+  "first_mcu_ms": 4004,
+  "observed_mcu_ms": 3616000,
+  "wall_seconds": 3620.567,
+  "vcd_bytes": 174152483,
+  "vcd_last_edge_ms": 3620459.077775,
+  "vcd_startup_summaries": 0,
+  "valid_uart_window": false,
+  "finished_utc": "2026-12-04T08:06:48Z",
+  "validation": {
+    "continuous_mcu_window_ms": 3616000,
+    "firmware_identity_from_uart": [
+      "lab4-metrics41"
+    ],
+    "statistics_window_ms": 3602074,
+    "adc_n_missed": [
+      180095,
+      4
+    ],
+    "imu_n_missed": [
+      180103,
+      0
+    ],
+    "heap_brk_used_bytes": [
+      1468,
+      1468,
+      1468,
+      1468,
+      1468
+    ],
+    "alarms_or_failures": [],
+    "mode_changes": [
+      [
+        "905020",
+        "MAINTENANCE"
+      ],
+      [
+        "1025028",
+        "ACTIVE"
+      ]
+    ],
+    "vcd_startup_summaries_across_fragments": 1,
+    "vcd_startup_fragment_bounds_ns": [
+      [
+        "vcd-startup-prefix.vcd",
+        0,
+        66666925
+      ],
+      [
+        "raw.vcd",
+        66678625,
+        7000802425
+      ]
+    ],
+    "single_confirmed_startup": true,
+    "vcd_reaches_last_telemetry": true,
+    "validated_acquisition": true,
+    "nominal_monitoring_pass": false
+  }
+}

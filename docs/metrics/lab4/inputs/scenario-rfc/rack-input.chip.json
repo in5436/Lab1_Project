@@ -1,0 +1,5 @@
+{
+  "name": "Rack Monitor Stimulus",
+  "pins": ["DOOR", "TEMP", "FAULT", "TX", "SCL", "SDA"],
+  "controls": []
+}

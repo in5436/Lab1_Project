@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+firmware = 'firmware/build/firmware.elf'
+elf = 'firmware/build/firmware.elf'
+rfc2217ServerPort = 48683
+vcdFile = 'rack-capture.vcd'

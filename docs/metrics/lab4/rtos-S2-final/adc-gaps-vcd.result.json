@@ -1,0 +1,89 @@
+[
+  {
+    "start_ms": 175013.4851,
+    "end_ms": 175062.454075,
+    "gap_ms": 48.968974999996135,
+    "nearby": [
+      [
+        175040.057025,
+        "[MEM] stack_reserved=1024 depth_est=584 spare=440 state=MEASURED"
+      ],
+      [
+        175049.765525,
+        "[MEM] heap_brk_used=1468 heap_room=932 heap_min_reserve=512"
+      ],
+      [
+        175057.652675,
+        "[RTOS_HEAP] total=6400 free=392 min_free=392"
+      ]
+    ]
+  },
+  {
+    "start_ms": 244012.04735,
+    "end_ms": 244060.712775,
+    "gap_ms": 48.66542499998468,
+    "nearby": [
+      [
+        244038.5918,
+        "[MEM] stack_reserved=1024 depth_est=584 spare=440 state=MEASURED"
+      ],
+      [
+        244046.780525,
+        "[MEM] heap_brk_used=1468 heap_room=932 heap_min_reserve=512"
+      ],
+      [
+        244055.961925,
+        "[RTOS_HEAP] total=6400 free=392 min_free=392"
+      ]
+    ]
+  },
+  {
+    "start_ms": 1805014.53975,
+    "end_ms": 1805058.112575,
+    "gap_ms": 43.57282499992289,
+    "nearby": [
+      [
+        1805036.044325,
+        "[MEM] stack_reserved=1024 depth_est=584 spare=440 state=MEASURED"
+      ],
+      [
+        1805044.228025,
+        "[MEM] heap_brk_used=1468 heap_room=932 heap_min_reserve=512"
+      ],
+      [
+        1805051.994525,
+        "[RTOS_HEAP] total=6400 free=392 min_free=392"
+      ]
+    ]
+  },
+  {
+    "start_ms": 2605012.864175,
+    "end_ms": 2605055.1195,
+    "gap_ms": 42.255324999801815,
+    "nearby": [
+      [
+        2605033.057775,
+        "[MEM] stack_reserved=1024 depth_est=584 spare=440 state=MEASURED"
+      ],
+      [
+        2605042.578275,
+        "[MEM] heap_brk_used=1468 heap_room=932 heap_min_reserve=512"
+      ],
+      [
+        2605050.384025,
+        "[RTOS_HEAP] total=6400 free=392 min_free=392"
+      ]
+    ]
+  },
+  {
+    "start_ms": 3608011.961425,
+    "end_ms": 3608120.200025,
+    "gap_ms": 108.23860000027344,
+    "nearby": [
+      [
+        3608040.1144,
+        "[STATS] window_ms=3602074"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "scenario": "flood",
+  "identity": "cc42e0d816c4",
+  "elf_sha256": "73b92cab1e865aa3ad4bad66a99856d7e389753ce6c3489fc2b47ac66def6e33",
+  "script_exit_code": 0,
+  "vcd_last_edge_ms": 55041.663275
+}
