@@ -50,19 +50,17 @@ static void platform_log_first_sample(const char *sensor, bool *logged)
 
 static void platform_delay_us(uint32_t us)
 {
-    uint32_t reload = SysTick->LOAD + 1U;
-    uint32_t total_ticks = us * (SystemCoreClock / 1000000U);
+    /* TIM14 already runs at 1 MHz during the pre-scheduler self-test. */
+    uint32_t modulus = TIM14->ARR + 1U;
     uint32_t elapsed = 0U;
-    uint32_t prev = SysTick->VAL;
+    uint32_t previous = TIM14->CNT;
 
-    while (elapsed < total_ticks) {
-        uint32_t now = SysTick->VAL;
-        if (now <= prev) {
-            elapsed += (prev - now);
-        } else {
-            elapsed += (prev + reload - now);
-        }
-        prev = now;
+    while (elapsed < us) {
+        uint32_t current = TIM14->CNT;
+        elapsed += current >= previous
+            ? current - previous
+            : modulus + current - previous;
+        previous = current;
     }
 }
 
@@ -298,7 +296,7 @@ static void platform_handle_command(const char *cmd)
         RTOS_RX_ResetStats();
         RTOS_UART_ResetDropped();
 
-        printf("[UART_RX] reset=OK\r\n");;
+        printf("[UART_RX] reset=OK\r\n");
 
     } else if (strncmp(cmd, "load", 4U) == 0 &&
                (cmd[4] == ' ' || cmd[4] == '\0')) {
@@ -316,6 +314,11 @@ static void platform_handle_command(const char *cmd)
         memory_probe_print();
         RTOS_PrintMemory();
 
+        RTOS_UART_SetDiagnostic(0U);
+
+    } else if (strcmp(cmd, "tasks") == 0 || strcmp(cmd, "TASKS") == 0) {
+        RTOS_UART_SetDiagnostic(1U);
+        RTOS_PrintTasks();
         RTOS_UART_SetDiagnostic(0U);
 
     } else if (strcmp(cmd, "status") == 0) {
@@ -705,6 +708,15 @@ void Platform_Step(void)
                 (int)s_monitor.last_accel.x_mg,
                 (int)s_monitor.last_accel.y_mg,
                 (int)s_monitor.last_accel.z_mg);
+#ifdef RACK_RX_TRACE
+        rtos_rx_stats_t rx;
+        RTOS_RX_GetStats(&rx);
+        printf("[RX_TRACE] ms=%lu bytes=%lu lines=%lu lost=%lu CR1=%08lx ISR=%08lx EN=%lu PEND=%lu\r\n",
+               (unsigned long)now, (unsigned long)rx.bytes, (unsigned long)rx.lines,
+               (unsigned long)rx.cmd_dropped, (unsigned long)USART2->CR1,
+               (unsigned long)USART2->ISR, (unsigned long)NVIC_GetEnableIRQ(USART2_IRQn),
+               (unsigned long)NVIC_GetPendingIRQ(USART2_IRQn));
+#endif
 
         perf_record(PERF_TELEMETRY, task_started_us);
 

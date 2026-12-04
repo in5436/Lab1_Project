@@ -6,5 +6,6 @@
 void RTOS_Start(UART_HandleTypeDef *huart);
 
 void RTOS_PrintMemory(void);
+void RTOS_PrintTasks(void);
 
 #endif

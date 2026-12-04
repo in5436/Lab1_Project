@@ -69,6 +69,13 @@ $(FREERTOS_DIR)/portable/GCC/ARM_CM0 \
 $(FREERTOS_DIR)/portable/MemMang
 
 OPT = -Os
+CFLAGS += $(RACK_DIAGNOSTIC_FLAGS)
+
+ifneq ($(RACK_EXPERIMENT),)
+CFLAGS += -DRACK_EXPERIMENT=$(RACK_EXPERIMENT)
+C_SOURCES += Platform/rtos_experiment.c
+$(BUILD_DIR)/$(TARGET).elf: $(BUILD_DIR)/rtos_experiment.o
+endif
 
 $(BUILD_DIR)/$(TARGET).elf: \
     $(BUILD_DIR)/tasks.o \

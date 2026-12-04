@@ -1,3 +1,4 @@
+import argparse
 import csv
 import re
 import time
@@ -5,8 +6,14 @@ from pathlib import Path
 
 import serial
 
-OUT = Path("docs/metrics/lab3/breakpoint.log")
-ACTIONS = Path("docs/metrics/lab3/breakpoint-actions.csv")
+parser = argparse.ArgumentParser(description="Sweep UART load sizes at a fixed interval")
+parser.add_argument("--out", type=Path, default=Path("docs/metrics/lab3/breakpoint.log"))
+parser.add_argument("--port", default="rfc2217://localhost:4000")
+parser.add_argument("--settle-ms", type=int, default=0,
+                    help="Delay from the telemetry line to the scheduled UART input")
+args = parser.parse_args()
+OUT = args.out
+ACTIONS = OUT.with_name(OUT.stem + "-actions.csv")
 STAGES = [("baseline", 0), ("burst_256", 256), ("burst_512", 512),
           ("burst_1024", 1024), ("burst_2048", 2048), ("burst_4096", 4096)]
 STAGE_SPACING_MS = 25000
@@ -25,7 +32,7 @@ stop_after = len(STAGES) * STAGE_SPACING_MS
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
-with serial.serial_for_url("rfc2217://localhost:4000", baudrate=115200,
+with serial.serial_for_url(args.port, baudrate=115200,
                            timeout=1) as port, \
      OUT.open("w", encoding="utf-8") as log, \
      ACTIONS.open("w", newline="", encoding="utf-8") as action_file:
@@ -54,6 +61,8 @@ with serial.serial_for_url("rfc2217://localhost:4000", baudrate=115200,
         elapsed = now - t0
         while next_action < len(schedule) and elapsed >= schedule[next_action][0]:
             _, cmd, stage = schedule[next_action]
+            if args.settle_ms:
+                time.sleep(args.settle_ms / 1000)
             port.write((cmd + "\n").encode("ascii"))
             writer.writerow([elapsed, now, stage, cmd])
             action_file.flush()

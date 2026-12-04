@@ -141,7 +141,8 @@ with serial.serial_for_url(args.port, baudrate=115200, timeout=0.2) as port, \
         if not check:
             raise RuntimeError("Missing [BUILD] banner")
 
-        match = re.search(r"\bgit=([0-9a-f]{12})\b", check[1])
+        pattern = r"\bgit=([0-9A-Za-z_.-]+)(?=\s|$)" if args.expected_sha else r"\bgit=([0-9a-f]{12})\b"
+        match = re.search(pattern, check[1])
 
         if not match:
             raise RuntimeError("Missing or invalid Git SHA in [BUILD]")

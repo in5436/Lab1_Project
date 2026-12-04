@@ -14,6 +14,39 @@ static TaskHandle_t s_monitor_task;
 static TaskHandle_t s_imu_task;
 static TaskHandle_t s_rx_task;
 static TaskHandle_t s_tx_task;
+static USART_TypeDef *s_fatal_uart;
+
+#ifdef RACK_EXPERIMENT
+_Noreturn void RTOS_RunExperiment(UART_HandleTypeDef *uart);
+#endif
+
+void rtos_trace_task(const void *task)
+{
+    GPIOA->BSRR = task == s_tx_task ? GPIO_PIN_8 : (uint32_t)GPIO_PIN_8 << 16U;
+}
+
+void rtos_trace_tick(unsigned int entering)
+{
+    GPIOB->BSRR = entering ? GPIO_PIN_0 : (uint32_t)GPIO_PIN_0 << 16U;
+}
+
+static void rtos_fatal_write(const char *message)
+{
+    if (s_fatal_uart == NULL) {
+        return;
+    }
+    while (*message != '\0') {
+        uint32_t budget = 100000U;
+
+        while ((s_fatal_uart->ISR & USART_ISR_TXE_TXFNF) == 0U && budget > 0U) {
+            budget--;
+        }
+        if (budget == 0U) {
+            return;
+        }
+        s_fatal_uart->TDR = (uint8_t)*message++;
+    }
+}
 
 static void MonitorTask(void *argument)
 {
@@ -40,16 +73,33 @@ static void MonitorTask(void *argument)
 
 void RTOS_Start(UART_HandleTypeDef *huart)
 {
+    GPIO_InitTypeDef marker = {
+        .Mode = GPIO_MODE_OUTPUT_PP,
+        .Pull = GPIO_NOPULL,
+        .Speed = GPIO_SPEED_FREQ_LOW,
+    };
+
+    s_fatal_uart = huart->Instance;
+    __HAL_RCC_GPIOB_CLK_ENABLE();
+    marker.Pin = GPIO_PIN_8;
+    HAL_GPIO_Init(GPIOA, &marker);
+    marker.Pin = GPIO_PIN_0;
+    HAL_GPIO_Init(GPIOB, &marker);
+
+#ifdef RACK_EXPERIMENT
+    RTOS_RunExperiment(huart);
+#endif
+
     if (!RTOS_UART_Init(huart)) {
         Error_Handler();
     }
 
     if (!RTOS_RX_Init(huart)) {
-    Error_Handler();
+        Error_Handler();
     }
 
     if (!RTOS_IMU_Init()) {
-    Error_Handler();
+        Error_Handler();
     }
 
     if (xTaskCreate(
@@ -123,9 +173,27 @@ void RTOS_PrintMemory(void)
     rtos_print_stack("Idle", xTaskGetIdleTaskHandle());
 }
 
+void RTOS_PrintTasks(void)
+{
+    static TaskStatus_t tasks[5];
+    uint32_t elapsed_us = 0U;
+    UBaseType_t count = uxTaskGetSystemState(tasks, 5U, &elapsed_us);
+
+    printf("[TASKS] elapsed_us=%lu tick_hz=%lu count=%lu\r\n",
+           (unsigned long)elapsed_us, (unsigned long)configTICK_RATE_HZ,
+           (unsigned long)count);
+    for (UBaseType_t i = 0U; i < count; ++i) {
+        printf("[RTOS_TASK] name=%s priority=%lu run_us=%lu free_min_words=%lu\r\n",
+               tasks[i].pcTaskName, (unsigned long)tasks[i].uxBasePriority,
+               (unsigned long)tasks[i].ulRunTimeCounter,
+               (unsigned long)tasks[i].usStackHighWaterMark);
+    }
+}
+
 void vApplicationMallocFailedHook(void)
 {
     taskDISABLE_INTERRUPTS();
+    rtos_fatal_write("\r\n[FATAL] RTOS_HEAP\r\n");
 
     for (;;) {
     }
@@ -136,9 +204,10 @@ void vApplicationStackOverflowHook(
     char *task_name)
 {
     (void)task;
-    (void)task_name;
-
     taskDISABLE_INTERRUPTS();
+    rtos_fatal_write("\r\n[FATAL] RTOS_STACK task=");
+    rtos_fatal_write(task_name);
+    rtos_fatal_write("\r\n");
 
     for (;;) {
     }
